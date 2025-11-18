@@ -43,7 +43,7 @@ import org.sputnikdev.bluetooth.manager.impl.BluetoothManagerBuilder;
 import org.sputnikdev.bluetooth.manager.transport.bluegiga.BluegigaFactory;
 import org.sputnikdev.bluetooth.manager.transport.tinyb.TinyBFactory;
 
-import javax.annotation.PreDestroy;
+// import javax.annotation.PreDestroy;
 import java.beans.IntrospectionException;
 import java.beans.Introspector;
 import java.beans.PropertyDescriptor;
@@ -88,7 +88,7 @@ public class BluetoothManagerCli implements DeviceDiscoveryListener, AdapterDisc
         }
     }
 
-    @PreDestroy
+    // @PreDestroy
     public void shutDown() {
         logger.info("Shutting down / disposing Bluetooth Manager");
         bluetoothManager.dispose();
@@ -104,7 +104,7 @@ public class BluetoothManagerCli implements DeviceDiscoveryListener, AdapterDisc
         logger.info("Adapter discovered: " + adapter);
     }
 
-    @Override
+    // @Override
     public void deviceLost(URL url) {
         logger.info("Device lost: " + url);
     }
